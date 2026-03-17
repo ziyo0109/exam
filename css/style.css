@@ -1,0 +1,271 @@
+*{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+header{
+    width: 100%;
+    height: 70px;
+    color: #272727;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 70px;
+}
+.header__logo{
+    display: flex;
+    align-items: center;
+}
+.header__logo--img{
+    width: 27px;
+}
+.nav__links{
+    display: flex;
+    gap: 50px;
+    padding-right: 200px;
+}
+.nav__links--link{
+    color: #272727;
+}
+.header__icon{
+    font-size: 18px;
+}
+.header__btn{
+    padding: 10px 25px;
+    border: none;
+    border-radius: 17px;
+    color: #fff;
+    background-color: #224300;
+}
+section{
+    height: 480px;
+    /* background-color: red; */
+    align-items: center;
+    padding-top: 40px;
+    margin-left: 65px;
+    display: flex;
+}
+.section__title{
+    width: 500px;
+    height: 400px;
+    /* background-color: rebeccapurple; */
+    color: #272727;
+}
+.section__title h1{
+    font-size: 45px;
+}
+.section__title b{
+    color:rgba(7, 134, 7, 0.959);
+}
+.section__title p{
+    font-size: 10px;
+    padding: 10px;
+}
+.section__img{
+    width: 400px;
+    height: 400px;
+    background-color: #224300;
+    border-radius: 50%;
+    margin-left: 100px;
+}
+.cardcha{
+    justify-content: center;
+    display: flex;
+    padding-top: 20px;
+    padding-right: 150px;
+}
+.cardcha img{
+    width: 180px;
+}
+.fa-star{
+    color: gold;
+    font-size: 15px;
+}
+.cardcha p{
+    color: gray;
+}
+.main{
+    width: 100%;
+}
+.main h3{
+    text-align: center;
+    color: #224300c3;
+    font-weight: 200;
+    padding-top: 30px;
+}
+.main h2{
+    text-align: center;
+    padding: 20px;
+}
+.main__cardchala{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 70px;
+}
+.main__card2{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+}
+.main__card2--title{
+    background-image: url(/img/Rectangle\ 51.png);
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    border-radius: 10px;
+}
+.main__card2--title p{
+    font-size: 18px;
+    color: #2F2E41;
+    padding: 15px;
+}
+.text1{
+    /* text-align: center; */
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+}
+.testimonals{
+    width: 100%;
+    /* background-color: red; */
+    color: #2F2E41;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.testimonals__title{
+    width: 400px;
+}
+.testimonals__img{
+    border-radius: 88%;
+    background-color: #224300;
+}
+.testimonals__title h5{
+    color: #FF6868;
+    letter-spacing: 17.5%;
+    padding: 10px 0;
+}
+.testimonals__title h3{
+    font-size: 33px;
+    padding: 10px 0;
+}
+.foot{
+    width: 100%;
+    /* background-color: rgb(237, 163, 163); */
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 700px;
+    padding:0 50px;
+}
+.texth5{
+    font-size: 12px;
+    color: #FF6868;
+    letter-spacing: 17.5%;
+    margin-top: 50px;
+    padding: 0 200px;
+}
+.foot__title{
+    display: flex;
+    justify-content: space-between;
+}
+.fa-chevron-left{
+    background-color: gray;
+    border-radius: 50%;
+    font-size: 30px;
+    color: #2f2e419c;
+}
+.fa-chevron-right{
+    background-color: #224300;
+    border-radius: 50%;
+    font-size: 30px;
+    color: #fff;
+}
+.side__card{
+    width: 200px;
+    height: 250px;
+    border-radius: 18px;
+    background-color: hsla(0, 12%, 90%, 0.975);
+    text-align: center;
+    padding-top: 30px;
+}
+.food{
+    width: 100%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    gap: 70px;
+}
+.pizza__logo{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.pizza__cards{
+    align-items: center;
+    justify-content: center;
+    display:flex;
+    gap: 70px;
+    padding: 30px;
+}
+.pizza__cards img{
+    border-radius: 20px;
+}
+.subscribe{
+    width: 100%;
+    height: 120px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.subscribe__title h2{
+    font-size: 18px;
+}
+.subscribe p{
+    font-size: 12px;
+}
+input{
+    border: 2px solid rgba(112, 108, 108, 0.217);
+    border-radius: 20px;
+    padding: 10px 22px;
+}
+.subscribe__icon{
+    font-size: 22px;
+    color: #2F2E41;
+}
+.fa-facebook{
+    background-color: #224300;
+    color: #fff;
+    font-size: 35px;
+    border-radius: 50%;
+}
+footer{
+    width: 100%;
+    height: 350px;
+    background-color: #A8BCA14D;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+}
+.footer__card1{
+    line-height: 1.5;
+}
+.footer__card2{
+    line-height: 1.5;
+    font-size: 15px;
+}
+.footer__card3 a{
+    color: #2F2E41;
+    line-height: 1.5;
+}
